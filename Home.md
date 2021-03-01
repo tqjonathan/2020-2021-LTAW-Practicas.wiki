@@ -30,10 +30,13 @@ Software empleado en la asignatura:
 * <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png" width="20" height="20">  **Visual Studio Code**
 * <img src="https://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/firefox/files/2017/12/firefox-logo-300x310.png" width="20" height="20">  **Firefox**
 
+# Prácticas
 
+# Enlaces de utilidad
 
  
-
+# Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
   
 
 
