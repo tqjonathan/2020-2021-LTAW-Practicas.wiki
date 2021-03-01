@@ -1,10 +1,10 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
+Bienvenido! a mi wiki sobre la asignatura LTAW
 
 ![](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/blob/main/P0/working.gif)
 
-## Índice
+# Índice
 * Sobre mí.
-* Descripción técnica.
+* Descripción Técnica.
 * Prácticas.
   * Práctica 1
   * Práctica 2
@@ -13,6 +13,26 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
   * Práctica 5
 * Enlaces de utilidad.
 
+
+# Sobre mí.
+Soy Jonathan, estudiante de **ISAM** de la **URJC**.
+
+# Descripción Técnica
+El equipo que utilizo para las praćticas es el siguiente:
+### _Hardware_
+|Equipo| SO |Procesador|RAM|Capacidad|
+|---------|-------|------|------|------|
+|HP-Envy 13|Win10/Ubuntu|Intel Core i7|8 GB|512 GB|
+
+### _Software_
+Software empleado en la asignatura:
+
+* <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png" width="20" height="20">  **Visual Studio Code**
+* <img src="https://ffp4g1ylyit3jdyti1hqcvtb-wpengine.netdna-ssl.com/firefox/files/2017/12/firefox-logo-300x310.png" width="20" height="20">  **Firefox**
+
+
+
+ 
 
   
 
