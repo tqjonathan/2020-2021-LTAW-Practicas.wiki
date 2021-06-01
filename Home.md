@@ -42,8 +42,6 @@ Software empleado en la asignatura:
 * [GitHub](https://github.com/tqjonathan)
 * [URJC](https://www.urjc.es/)
 * [GISAM](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
-
-
  
 # Licencia
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
