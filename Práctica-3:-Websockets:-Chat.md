@@ -1,6 +1,7 @@
 # **Good Vibes | Chat**
 
 ***
+## Funcionamieno y Puesta en marcha.
 
 El chat se basa en el uso de _websocket_, y las librerías _express_ y _socket.io_.
 
