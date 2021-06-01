@@ -15,7 +15,7 @@ El manejo de las peticiones y respuestas, se realiza mediante un servidor (funci
 
 En el caso en el que el recurso solicitado no existiese o se encontrase en otro path, el servidor devuelve una respuesta 404 Not Found.
 
-## Back-end
+## Front-end
 
 Está formada por un conjunto de páginas html y css, las cuales son: página principal, página de cada producto y página de error de solicitud, y un fichero css para el diseño de todas las páginas.
 
