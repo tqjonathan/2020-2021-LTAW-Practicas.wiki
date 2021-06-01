@@ -19,3 +19,8 @@ Una interfaz se cargará mostrándonos información relativa al sistema, usuario
 Además cuenta con un botón que enviará un mensaje de prueba a cada uno de los usuarios conectados.
 
 Para acceder al chat como usuario, seguimos el mismo proceso que en la P3, desde un navegador buscamos la url `localhost:9000` y nos registramos con un _nick_ y empezamos a chatear.
+
+
+# Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+  
