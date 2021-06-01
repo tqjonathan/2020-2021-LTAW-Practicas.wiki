@@ -8,7 +8,7 @@ Para iniciar el chat, debemos ejecutar desde el terminal, en el directorio de la
 
 A continuación el servidor se iniciará y estará escuchando en el puerto `9000`, desde una o varias pestañas del navegador, tantas como usuarios queramos, accederemos a la interfaz web del chat, buscando la url: `localhost:9000`.
 
-La primera parte de chat, nos indica que utilicemos un _nick_ para poder acceder al chat, este _nick_ debe ser único, es decir, en caso que haya un usuario conectado usandolo, se le denegará el acceso y deberá usar un _nick_ distinto.
+La primera parte de chat, nos indica que utilicemos un _nick_ para poder acceder al mismo, este _nick_ debe ser único, es decir, en caso que haya un usuario conectado usandolo, se le denegará el acceso y deberá usar un _nick_ distinto.
 
 Una vez dentro, ya podremos chatear con los usuarios conectados, el servidor se encargará de identificar cada tipo de mensaje (evento), tanto de conexión, desconexión, mensaje o ayuda.
 
