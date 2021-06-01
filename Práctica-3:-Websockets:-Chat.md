@@ -15,3 +15,6 @@ Una vez dentro, ya podremos chatear con los usuarios conectados, el servidor se 
 
 En el caso de un mensaje de ayuda `/help`, el servdidor mostrará al usuario solicitante los distintos comandos disponibles, y una breve descripción de cada uno.
 
+# Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+  
