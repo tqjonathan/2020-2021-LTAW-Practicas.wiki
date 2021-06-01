@@ -17,3 +17,7 @@ A las páginas creadas previamente en la P1, se han añadido las páginas corres
 Para iniciar el servidor, debemos ejecutar el comando: `node tienda.js` desde el terminal y en el directorio en el cual se encuentre el fichero.
 
 A continuación, desde un navegador web, como por ejemplo _Firefox_ accedemos a la dirección `localhost:900`, y podremos navegar a través de las distintas páginas que compone nuestra tienda.
+
+# Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+  
