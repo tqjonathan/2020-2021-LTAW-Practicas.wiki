@@ -25,3 +25,6 @@ Para iniciar el servidor, debemos ejecutar el comando: `node tienda.js` desde el
 
 A continuación, desde un navegador web, como por ejemplo _Firefox_ accedemos a la dirección `localhost:900`.
 
+# Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+  
