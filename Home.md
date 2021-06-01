@@ -32,6 +32,11 @@ Software empleado en la asignatura:
 
 # Prácticas
 
+* [P1 - Node.js](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Node.js)
+* [P2 - Interacción Cliente Servidor](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Interacci%C3%B3n-Cliente-Servidor)
+* [P3 - Websockets: Chat](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets:-Chat)
+* [P4 - Electron: Chat](https://github.com/tqjonathan/2020-2021-LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Electron:-Chat)
+
 # Enlaces de utilidad
 
 * [GitHub](https://github.com/tqjonathan)
